@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affinex - FAQ</title>
+
+<style>
+body{
+  margin:0;
+  font-family:system-ui;
+  background:#050705;
+  color:#fff;
+}
+
+/* ===== NAVBAR (CENTERED LIKE INDEX) ===== */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 40px;
+  position:fixed;
+  width:100%;
+  top:0;
+  background:rgba(0,0,0,0.4);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(0,255,120,0.1);
+  z-index:1000;
+}
+
+.logo{
+  color:#00ff88;
+  font-weight:700;
+  font-size:20px;
+  flex:1;
+}
+
+.navLinks{
+  display:flex;
+  gap:10px;
+  list-style:none;
+  padding:0;
+  margin:0;
+  justify-content:center;
+  flex:2;
+}
+
+nav::after{
+  content:"";
+  flex:1;
+}
+
+.navLinks a{
+  text-decoration:none;
+  color:#aaa;
+  padding:8px 14px;
+  border-radius:999px;
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(0,255,120,0.1);
+  transition:0.3s;
+  font-size:14px;
+}
+
+.navLinks a:hover{
+  background:rgba(0,255,136,0.1);
+  color:#00ff88;
+  border-color:#00ff88;
+}
+
+.navLinks a.active{
+  background:#00ff88;
+  color:#000;
+  font-weight:700;
+}
+
+/* ===== PAGE CONTENT ===== */
+.container{
+  padding:120px 40px 60px;
+  max-width:900px;
+  margin:auto;
+}
+
+h1{
+  color:#00ff88;
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+p{
+  color:#aaa;
+  line-height:1.6;
+}
+
+/* FAQ BOXES */
+.faq{
+  margin-top:25px;
+}
+
+.faq-item{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(0,255,120,0.15);
+  border-radius:15px;
+  padding:18px;
+  margin-bottom:15px;
+  transition:0.3s;
+}
+
+.faq-item:hover{
+  border-color:#00ff88;
+  transform:translateY(-3px);
+}
+
+.faq-item h3{
+  color:#00ff88;
+  margin-bottom:8px;
+  font-size:18px;
+}
+
+.faq-item p{
+  color:#aaa;
+  font-size:14px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav{
+    flex-wrap:wrap;
+    gap:15px;
+    padding:15px;
+  }
+
+  .navLinks{
+    width:100%;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">✕ Affinex</div>
+
+  <ul class="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="faq.html" class="active">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <h1>Frequently Asked Questions</h1>
+  <p>Everything you need to know about Affinex</p>
+
+  <div class="faq">
+
+    <div class="faq-item">
+      <h3>What is Affinex?</h3>
+      <p>Affinex is a digital learning and affiliate platform where you can learn skills and earn online.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>How do I earn money?</h3>
+      <p>By sharing your affiliate link and earning commissions when others join or buy courses.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Is it free to join?</h3>
+      <p>Yes, account creation is free. Some premium courses are paid.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>When do I get paid?</h3>
+      <p>Withdrawals are processed once you reach the minimum payout threshold.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Can I use my phone?</h3>
+      <p>Yes, Affinex works on both mobile and desktop devices.</p>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

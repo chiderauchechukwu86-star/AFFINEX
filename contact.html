@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affinex - Contact</title>
+
+<style>
+body{
+  margin:0;
+  font-family:system-ui;
+  background:#050705;
+  color:#fff;
+}
+
+/* ===== NAVBAR (CENTERED LIKE INDEX) ===== */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 40px;
+  position:fixed;
+  width:100%;
+  top:0;
+  background:rgba(0,0,0,0.4);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(0,255,120,0.1);
+  z-index:1000;
+}
+
+.logo{
+  color:#00ff88;
+  font-weight:700;
+  font-size:20px;
+  flex:1;
+}
+
+.navLinks{
+  display:flex;
+  gap:10px;
+  list-style:none;
+  padding:0;
+  margin:0;
+  justify-content:center;
+  flex:2;
+}
+
+nav::after{
+  content:"";
+  flex:1;
+}
+
+.navLinks a{
+  text-decoration:none;
+  color:#aaa;
+  padding:8px 14px;
+  border-radius:999px;
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(0,255,120,0.1);
+  transition:0.3s;
+  font-size:14px;
+}
+
+.navLinks a:hover{
+  background:rgba(0,255,136,0.1);
+  color:#00ff88;
+  border-color:#00ff88;
+}
+
+.navLinks a.active{
+  background:#00ff88;
+  color:#000;
+  font-weight:700;
+}
+
+/* ===== PAGE CONTENT ===== */
+.container{
+  padding:120px 40px 60px;
+  max-width:900px;
+  margin:auto;
+}
+
+h1{
+  color:#00ff88;
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+p{
+  color:#aaa;
+}
+
+/* CONTACT FORM */
+.form{
+  margin-top:30px;
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(0,255,120,0.15);
+  border-radius:18px;
+  padding:25px;
+  backdrop-filter:blur(10px);
+}
+
+.form input,
+.form textarea{
+  width:100%;
+  padding:12px;
+  margin-bottom:15px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.1);
+  background:rgba(0,0,0,0.3);
+  color:#fff;
+  outline:none;
+}
+
+.form input:focus,
+.form textarea:focus{
+  border-color:#00ff88;
+}
+
+.form button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#00ff88;
+  color:#000;
+  font-weight:700;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.form button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 0 20px rgba(0,255,136,0.3);
+}
+
+/* INFO BOX */
+.contact-info{
+  margin-top:25px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+}
+
+.info-card{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(0,255,120,0.15);
+  border-radius:15px;
+  padding:15px;
+}
+
+.info-card h3{
+  color:#00ff88;
+  margin-bottom:5px;
+}
+
+.info-card p{
+  color:#aaa;
+  font-size:14px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav{
+    flex-wrap:wrap;
+    gap:15px;
+    padding:15px;
+  }
+
+  .navLinks{
+    width:100%;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">✕ Affinex</div>
+
+  <ul class="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <h1>Contact Us</h1>
+  <p>We’re here to help. Send us a message anytime.</p>
+
+  <!-- FORM -->
+  <div class="form">
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button onclick="comingSoon()">Send Message</button>
+  </div>
+
+  <!-- INFO -->
+  <div class="contact-info">
+
+    <div class="info-card">
+      <h3>Email</h3>
+      <p>support@affinex.com</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Phone</h3>
+      <p>+234 000 000 0000</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Response Time</h3>
+      <p>Within 24 hours</p>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+function comingSoon(){
+  alert("🚧 Message system coming soon!");
+}
+</script>
+
+</body>
+</html>

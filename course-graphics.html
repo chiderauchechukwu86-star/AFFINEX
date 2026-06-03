@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Graphics Design Course</title>
+
+<style>
+body{
+  margin:0;
+  font-family:system-ui;
+  background:#050705;
+  color:#fff;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:18px 40px;
+  position:fixed;
+  width:100%;
+  top:0;
+  background:rgba(0,0,0,0.4);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(0,255,120,0.1);
+}
+
+.logo{color:#00ff88;font-weight:700;}
+
+.container{
+  padding:120px 40px;
+  max-width:1000px;
+  margin:auto;
+}
+
+.heroImg{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  border-radius:20px;
+  border:1px solid rgba(0,255,120,0.2);
+}
+
+h1 span{color:#00ff88;}
+
+.card{
+  margin-top:20px;
+  padding:20px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(0,255,120,0.15);
+}
+
+ul{
+  color:#aaa;
+  line-height:1.8;
+}
+
+button{
+  margin-top:20px;
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:12px;
+  background:#00ff88;
+  font-weight:700;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">Affinex</div>
+  <a href="courses.html" style="color:#aaa;text-decoration:none;">← Back</a>
+</nav>
+
+<div class="container">
+
+  <img class="heroImg" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+
+  <h1>Graphics Design <span>Mastery</span></h1>
+
+  <div class="card">
+    <h3 style="color:#00ff88;">What you will learn</h3>
+    <ul>
+      <li>Logo design from scratch</li>
+      <li>Brand identity creation</li>
+      <li>Flyers & posters</li>
+      <li>Social media design</li>
+      <li>Client freelancing setup</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3 style="color:#00ff88;">Tools Used</h3>
+    <p style="color:#aaa;">Canva, Photoshop basics, Figma</p>
+  </div>
+
+  <button>Buy Course - ₦5,000</button>
+
+</div>
+
+</body>
+</html>

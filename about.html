@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affinex - About</title>
+
+<style>
+body{
+  margin:0;
+  font-family:system-ui;
+  background:#050705;
+  color:#fff;
+}
+
+/* ===== NAVBAR (CENTERED LIKE INDEX) ===== */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 40px;
+  position:fixed;
+  width:100%;
+  top:0;
+  background:rgba(0,0,0,0.4);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(0,255,120,0.1);
+  z-index:1000;
+}
+
+.logo{
+  color:#00ff88;
+  font-weight:700;
+  font-size:20px;
+  flex:1;
+}
+
+.navLinks{
+  display:flex;
+  gap:10px;
+  list-style:none;
+  padding:0;
+  margin:0;
+  justify-content:center;
+  flex:2;
+}
+
+nav::after{
+  content:"";
+  flex:1;
+}
+
+.navLinks a{
+  text-decoration:none;
+  color:#aaa;
+  padding:8px 14px;
+  border-radius:999px;
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(0,255,120,0.1);
+  transition:0.3s;
+  font-size:14px;
+}
+
+.navLinks a:hover{
+  background:rgba(0,255,136,0.1);
+  color:#00ff88;
+  border-color:#00ff88;
+}
+
+.navLinks a.active{
+  background:#00ff88;
+  color:#000;
+  font-weight:700;
+}
+
+/* ===== PAGE CONTENT ===== */
+.container{
+  padding:120px 40px 60px;
+  max-width:1000px;
+  margin:auto;
+}
+
+h1{
+  color:#00ff88;
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+p{
+  color:#aaa;
+  line-height:1.7;
+}
+
+/* ABOUT CARDS */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+
+.card{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(0,255,120,0.15);
+  border-radius:18px;
+  padding:20px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:#00ff88;
+  box-shadow:0 0 25px rgba(0,255,136,0.1);
+}
+
+.card h3{
+  color:#00ff88;
+  margin-bottom:10px;
+}
+
+.card p{
+  color:#aaa;
+  font-size:14px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav{
+    flex-wrap:wrap;
+    gap:15px;
+    padding:15px;
+  }
+
+  .navLinks{
+    width:100%;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">✕ Affinex</div>
+
+  <ul class="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <h1>About Affinex</h1>
+
+  <p>
+    Affinex is a modern digital learning and affiliate platform built to help
+    users learn skills and earn income online. Our goal is to empower young
+    people with practical skills and real earning opportunities.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>🚀 Our Mission</h3>
+      <p>To help users learn high-income digital skills and build financial independence.</p>
+    </div>
+
+    <div class="card">
+      <h3>💡 What We Offer</h3>
+      <p>Courses in design, coding, AI, and affiliate marketing systems.</p>
+    </div>
+
+    <div class="card">
+      <h3>💰 Affiliate System</h3>
+      <p>Earn commissions by referring others to learn on Affinex.</p>
+    </div>
+
+    <div class="card">
+      <h3>📈 Growth Focus</h3>
+      <p>We focus on real-world skills that generate real income online.</p>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

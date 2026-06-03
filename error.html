@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Affinex - Error</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui, Arial;
+}
+
+body{
+  background:#050705;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:100vh;
+  overflow:hidden;
+}
+
+/* background glow */
+.bgGlow{
+  position:absolute;
+  width:600px;
+  height:600px;
+  background:radial-gradient(circle, rgba(0,255,136,0.15), transparent 60%);
+  filter:blur(80px);
+}
+
+/* card */
+.error-box{
+  text-align:center;
+  padding:40px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(0,255,136,0.15);
+  backdrop-filter:blur(15px);
+  z-index:2;
+  width:90%;
+  max-width:400px;
+}
+
+/* big number */
+.error-code{
+  font-size:80px;
+  font-weight:900;
+  color:#00ff88;
+  letter-spacing:2px;
+}
+
+/* text */
+.error-title{
+  font-size:22px;
+  margin-top:10px;
+  font-weight:700;
+}
+
+.error-text{
+  margin-top:10px;
+  color:#aaa;
+  font-size:14px;
+  line-height:1.5;
+}
+
+/* button */
+.home-btn{
+  margin-top:25px;
+  display:inline-block;
+  padding:12px 20px;
+  border-radius:12px;
+  background:#00ff88;
+  color:#000;
+  text-decoration:none;
+  font-weight:700;
+  transition:0.3s;
+}
+
+.home-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 0 25px rgba(0,255,136,0.4);
+}
+
+/* small animation */
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+}
+
+.error-box{
+  animation:float 4s ease-in-out infinite;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bgGlow"></div>
+
+<div class="error-box">
+  <div class="error-code">404</div>
+  <div class="error-title">🚧 Feature Not Available</div>
+  <div class="error-text">
+    This feature is currently under development in Affinex.<br>
+    Please check back later or return to dashboard.
+  </div>
+
+  <a href="index.html" class="home-btn">Return Home</a>
+</div>
+
+</body>
+</html>

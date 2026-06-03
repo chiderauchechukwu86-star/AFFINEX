@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Affinex Login</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui, Arial;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#050705;
+  color:white;
+  overflow:hidden;
+}
+
+/* glow background */
+.bg{
+  position:absolute;
+  width:500px;
+  height:500px;
+  background:radial-gradient(circle, rgba(0,255,136,0.2), transparent 60%);
+  filter:blur(80px);
+  top:-100px;
+  left:-100px;
+}
+
+/* login box */
+.card{
+  width:360px;
+  padding:30px;
+  border-radius:25px;
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(0,255,136,0.2);
+  backdrop-filter:blur(20px);
+  box-shadow:0 0 40px rgba(0,255,136,0.08);
+  z-index:2;
+  position:relative;
+}
+
+/* logo */
+.logo{
+  text-align:center;
+  font-size:22px;
+  font-weight:800;
+  color:#00ff88;
+  margin-bottom:10px;
+}
+
+/* title */
+h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+/* inputs */
+input{
+  width:100%;
+  padding:14px;
+  margin:10px 0;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,0.1);
+  background:rgba(255,255,255,0.05);
+  color:white;
+  outline:none;
+  transition:0.3s;
+}
+
+input:focus{
+  border-color:#00ff88;
+  box-shadow:0 0 10px rgba(0,255,136,0.3);
+}
+
+/* button */
+button{
+  width:100%;
+  padding:14px;
+  margin-top:15px;
+  border:none;
+  border-radius:12px;
+  background:#00ff88;
+  font-weight:700;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 0 25px rgba(0,255,136,0.4);
+}
+
+/* switch text */
+.switch{
+  text-align:center;
+  margin-top:15px;
+  font-size:13px;
+  color:#aaa;
+  cursor:pointer;
+}
+
+.switch span{
+  color:#00ff88;
+  font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="card">
+  <div class="logo">✕ Affinex</div>
+  <h2 id="title">Welcome Back</h2>
+
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="auth()" id="btn">Login</button>
+
+  <div class="switch" onclick="toggle()">
+    <span>Don't have an account?</span> Register
+  </div>
+</div>
+
+<script>
+let isLogin = true;
+
+function toggle(){
+  isLogin = !isLogin;
+
+  document.getElementById("title").innerText =
+    isLogin ? "Welcome Back" : "Create Account";
+
+  document.getElementById("btn").innerText =
+    isLogin ? "Login" : "Register";
+}
+
+function auth(){
+  let user = document.getElementById("username").value;
+  let pass = document.getElementById("password").value;
+
+  if(!user || !pass){
+    alert("Please fill all fields");
+    return;
+  }
+
+  if(isLogin){
+    if(user === localStorage.getItem("user") &&
+       pass === localStorage.getItem("pass")){
+      localStorage.setItem("loggedIn", "true");
+      window.location.href = "index.html";
+    } else {
+      alert("Wrong username or password");
+    }
+  } else {
+    localStorage.setItem("user", user);
+    localStorage.setItem("pass", pass);
+
+    alert("Account created! Now login.");
+    toggle();
+  }
+}
+</script>
+
+</body>
+</html>
